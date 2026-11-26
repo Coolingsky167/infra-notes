@@ -1,0 +1,14 @@
+﻿# Obsidian local state (window layout, changes constantly, contains local paths)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+~$*
+*.tmp
